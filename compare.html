@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <title>2-Car Comparison Tool — Compare All 6 Models Side by Side | Ridewar</title>
+  <meta name="description"
+    content="Compare any two of our 6 2026 car models side by side across horsepower, 0–60 mph times, MSRP, curb weight, range/efficiency, pros, and cons.">
+  <link rel="canonical" href="https://checkmycar.space/compare.html">
+  <meta name="theme-color" content="#e11d48">
+  <link rel="icon" href="assets/images/site/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="Ridewar feed" href="feed.xml">
+  <meta property="og:site_name" content="Ridewar">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="2-Car Comparison Tool — Compare All 6 Models Side by Side | Ridewar">
+  <meta property="og:description"
+    content="Compare any two of our 6 2026 car models side by side across horsepower, 0–60 mph times, MSRP, curb weight, range/efficiency, pros, and cons.">
+  <meta property="og:url" content="https://checkmycar.space/compare.html">
+  <meta property="og:image" content="https://checkmycar.space/assets/images/site/og-default.jpg">
+  <meta property="og:image:secure_url" content="https://checkmycar.space/assets/images/site/og-default.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ridewar comparison tool">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2-Car Comparison Tool — Compare All 6 Models Side by Side | Ridewar">
+  <meta name="twitter:description"
+    content="Compare any two of our 6 2026 car models side by side across horsepower, 0–60 mph times, MSRP, curb weight, range/efficiency, pros, and cons.">
+  <meta name="twitter:image" content="https://checkmycar.space/assets/images/site/og-default.jpg">
+  <meta name="twitter:image:alt" content="Ridewar comparison tool">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <section class="hero" style="padding:48px 0;">
+    <div class="container">
+      <span class="hero-tag hero-animate-1">Interactive Comparison Tool</span>
+      <h1 class="hero-animate-2">Compare Any Two Cars Side by Side</h1>
+      <p class="hero-animate-3" style="margin-bottom:0; max-width:720px;">Choose from all 6 vehicles in our database to
+        compare structured specs, acceleration, pricing, strengths, and trade-offs.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="compare-selectors reveal">
+        <div><label for="car-select-a" style="display:block; font-weight:700; margin-bottom:8px;">Vehicle
+            A</label><select id="car-select-a" class="compare-select"></select></div>
+        <button type="button" class="vs-badge" id="swap-btn" title="Swap vehicles"
+          aria-label="Swap vehicles">VS</button>
+        <div><label for="car-select-b" style="display:block; font-weight:700; margin-bottom:8px;">Vehicle
+            B</label><select id="car-select-b" class="compare-select"></select></div>
+      </div>
+      <p id="compare-summary" class="compare-summary"></p>
+      <div class="compare-preview-grid">
+        <div id="preview-car-a" class="compare-car-banner"></div>
+        <div id="preview-car-b" class="compare-car-banner"></div>
+      </div>
+      <div class="table-wrap reveal">
+        <table class="spec-table compare-table">
+          <thead>
+            <tr>
+              <th>Metric / Feature</th>
+              <th id="th-a">Vehicle A</th>
+              <th id="th-b">Vehicle B</th>
+            </tr>
+          </thead>
+          <tbody id="compare-table-body"></tbody>
+        </table>
+      </div>
+      <p style="margin-top:14px; color:var(--text-secondary); font-size:.9rem;">Tip: the URL updates as you choose, so
+        you can copy and share any comparison. Click the VS badge to swap cars.</p>
+    </div>
+  </section>
+  <div id="compare-data" hidden>
+    <div data-car-id="bmw-m5-touring-2026"
+          data-name="2026 BMW M5 Touring (G99)" data-short-name="2026 BMW M5 Touring (G99)"
+          data-category="Sedans &amp; Wagons" data-url="cars/2026-bmw-m5-touring.html"
+          data-thumb="assets/images/cars/2026-bmw-m5-touring/thumb.jpg" data-msrp="$121,500"
+          data-msrp-num="121500" data-powertrain="4.4L V8 Twin-Turbo PHEV" data-horsepower="717 hp" data-hp-num="717"
+          data-torque="738 lb-ft" data-zero-to-sixty="3.5 sec" data-zero-to-sixty-num="3.5" data-top-speed="190 mph"
+          data-drivetrain="M xDrive AWD / 8-Speed Auto" data-fuel-economy="25 Miles EV Range / 50 MPGe" data-curb-weight="5,530 lbs"
+          data-cargo-space="57.6 cu ft (Folded)" data-rating="8.9 / 10" data-rating-num="8.9"
+          data-excerpt="Combining a twin-turbo V8 with an electric motor, the M5 Touring delivers supercar straight-line speed alongside genuine family wagon utility."
+          data-pros="717 hp and 738 lb-ft with silent electric daily commuting||Practical wagon cargo bay with split tailgate glass||Rear-biased M xDrive allows controllable drift angles"
+          data-cons="Over 5,500 lbs curb weight is noticeable in tight chicanes||Complex iDrive 8.5 menu structure takes learning||High MSRP once executive and carbon packages are added"
+          data-search="2026 bmw m5 touring (g99) 2026 bmw m5 touring review: 717-hp plug-in hybrid wagon hits us &amp; uk showrooms 4.4l v8 twin-turbo phev sedans &amp; wagons bmw">
+    </div>
+    <div data-car-id="chevrolet-corvette-zr1-2026"
+          data-name="2026 Chevrolet Corvette ZR1" data-short-name="2026 Chevrolet Corvette ZR1"
+          data-category="Sports &amp; Performance" data-url="cars/2026-chevrolet-corvette-zr1.html"
+          data-thumb="assets/images/cars/2026-chevrolet-corvette-zr1/thumb.jpg" data-msrp="$174,995"
+          data-msrp-num="174995" data-powertrain="5.5L Twin-Turbo LT7 V8" data-horsepower="1,064 hp" data-hp-num="1064"
+          data-torque="828 lb-ft" data-zero-to-sixty="2.3 sec" data-zero-to-sixty-num="2.3" data-top-speed="233 mph"
+          data-drivetrain="RWD / 8-Speed Dual-Clutch" data-fuel-economy="14 MPG Combined (Est.)" data-curb-weight="3,670 lbs"
+          data-cargo-space="12.6 cu ft" data-rating="9.6 / 10" data-rating-num="9.6"
+          data-excerpt="With a twin-turbocharged 5.5-liter flat-plane-crank LT7 V8 and 233-mph top speed, the C8 ZR1 rewrites the rules of value-per-horsepower."
+          data-pros="Unmatched 1,064 hp output at a fraction of European hypercar prices||Split-window rear glass tribute improves engine bay cooling||Available ZTK aero package generates over 1,200 lbs of downforce"
+          data-cons="Rearward visibility remains tight with the high carbon wing||Wide body requires extra care in narrow urban lanes||Dealer markups may inflate early transaction prices"
+          data-search="2026 chevrolet corvette zr1 2026 chevrolet corvette zr1: 1,064 horsepower makes america’s supercar a hypercar slayer 5.5l twin-turbo lt7 v8 sports &amp; performance chevrolet">
+    </div>
+    <div data-car-id="bmw-m2-cs-2026"
+          data-name="2026 BMW M2 CS" data-short-name="2026 BMW M2 CS"
+          data-category="Sports &amp; Performance" data-url="cars/2026-bmw-m2-cs.html"
+          data-thumb="assets/images/cars/2026-bmw-m2-cs/thumb.jpg" data-msrp="$98,600"
+          data-msrp-num="98600" data-powertrain="3.0L Twin-Turbo Inline-6" data-horsepower="523 hp" data-hp-num="523"
+          data-torque="479 lb-ft" data-zero-to-sixty="3.6 sec" data-zero-to-sixty-num="3.6" data-top-speed="188 mph"
+          data-drivetrain="RWD / 8-Speed M Steptronic" data-fuel-economy="19 MPG Combined (Est.)" data-curb-weight="3,770 lbs"
+          data-cargo-space="13.8 cu ft" data-rating="9.3 / 10" data-rating-num="9.3"
+          data-excerpt="Lighter, sharper, and packing M3 Competition power into a compact wheelbase, the 2026 M2 CS is built for back-road purists."
+          data-pros="Playful rear-wheel-drive balance with Active M Differential||Carbon-fiber roof, hood, and bucket seats trim ~75 lbs||Usable trunk and rear seats for weekend road trips"
+          data-cons="Automatic-only powertrain on the CS variant||Stiff suspension tuning over rough winter roads||Nearly $30k premium over the base M2"
+          data-search="2026 bmw m2 cs 2026 bmw m2 cs first drive: 523 hp and carbon diet make it the purest modern m car 3.0l twin-turbo inline-6 sports &amp; performance bmw">
+    </div>
+    <div data-car-id="ferrari-12cilindri-2026"
+          data-name="2026 Ferrari 12Cilindri" data-short-name="2026 Ferrari 12Cilindri"
+          data-category="Sports &amp; Performance" data-url="cars/2026-ferrari-12cilindri.html"
+          data-thumb="assets/images/cars/2026-ferrari-12cilindri/thumb.jpg" data-msrp="$467,000"
+          data-msrp-num="467000" data-powertrain="6.5L Naturally Aspirated V12" data-horsepower="819 hp" data-hp-num="819"
+          data-torque="500 lb-ft" data-zero-to-sixty="2.8 sec" data-zero-to-sixty-num="2.8" data-top-speed="211 mph"
+          data-drivetrain="RWD / 8-Speed F1 DCT" data-fuel-economy="13 MPG Combined (Est.)" data-curb-weight="3,439 lbs (Dry) / ~3,748 lbs (Curb)"
+          data-cargo-space="9.5 cu ft" data-rating="9.7 / 10" data-rating-num="9.7"
+          data-excerpt="No turbos, no hybrid batteries—just 819 horsepower from a howling 6.5-liter V12 wrapped in 365 GTB/4 Daytona-inspired bodywork."
+          data-pros="Spine-tingling 9,500-rpm redline without turbo muffling||Four-wheel independent steering makes a front-V12 GT feel nimble||Dual-cockpit cabin with dedicated passenger display"
+          data-cons="Capacitive steering wheel touch controls take patience||Multi-year waiting list and $467k base price||Thirsty fuel consumption during spirited driving"
+          data-search="2026 ferrari 12cilindri 2026 ferrari 12cilindri review: a 9,500-rpm naturally aspirated v12 masterpiece 6.5l naturally aspirated v12 sports &amp; performance ferrari">
+    </div>
+    <div data-car-id="audi-rs6-avant-2026"
+          data-name="2026 Audi RS 6 Avant Performance" data-short-name="2026 Audi RS 6 Avant Performance"
+          data-category="Sedans &amp; Wagons" data-url="cars/2026-audi-rs6-avant-performance.html"
+          data-thumb="assets/images/cars/2026-audi-rs6-avant-performance/thumb.jpg" data-msrp="$127,895"
+          data-msrp-num="127895" data-powertrain="4.0L Twin-Turbo V8 Mild-Hybrid" data-horsepower="621 hp" data-hp-num="621"
+          data-torque="627 lb-ft" data-zero-to-sixty="3.3 sec" data-zero-to-sixty-num="3.3" data-top-speed="174 mph (190 opt.)"
+          data-drivetrain="Quattro AWD / 8-Speed Tiptronic" data-fuel-economy="17 MPG Combined" data-curb-weight="4,982 lbs"
+          data-cargo-space="59.3 cu ft (Max)" data-rating="9.2 / 10" data-rating-num="9.2"
+          data-excerpt="Larger turbochargers, reduced sound deadening, and a mechanical center differential keep Audi’s flagship super-wagon at the top of enthusiast wishlists."
+          data-pros="Muscular widebody styling turns heads everywhere||30 cu ft cargo hold behind rear seats swallows family luggage||All-weather Quattro traction with rear sport differential"
+          data-cons="Dual-touchscreen MMI interface collects fingerprints||22-inch wheels require vigilance around deep potholes||Fuel economy hovers in the mid-teens"
+          data-search="2026 audi rs 6 avant performance 2026 audi rs 6 avant performance review: 621 hp of flared-fender autobahn perfection 4.0l twin-turbo v8 mild-hybrid sedans &amp; wagons audi">
+    </div>
+    <div data-car-id="cadillac-ct5-v-blackwing-2026"
+          data-name="2026 Cadillac CT5-V Blackwing" data-short-name="2026 Cadillac CT5-V Blackwing"
+          data-category="Sedans &amp; Wagons" data-url="cars/2026-cadillac-ct5-v-blackwing.html"
+          data-thumb="assets/images/cars/2026-cadillac-ct5-v-blackwing/thumb.jpg" data-msrp="$97,690"
+          data-msrp-num="97690" data-powertrain="6.2L Supercharged LT4 V8" data-horsepower="668 hp" data-hp-num="668"
+          data-torque="659 lb-ft" data-zero-to-sixty="3.4 sec" data-zero-to-sixty-num="3.4" data-top-speed="205 mph"
+          data-drivetrain="RWD / 6-Speed Manual or 10-Auto" data-fuel-economy="15 MPG Combined" data-curb-weight="4,123 lbs"
+          data-cargo-space="11.9 cu ft" data-rating="9.5 / 10" data-rating-num="9.5"
+          data-excerpt="Updated with a 33-inch curved LED display and Precision Track Package, the CT5-V Blackwing remains the ultimate analog-spirited luxury sedan."
+          data-pros="Available 6-speed Tremec manual with no-lift shift capability||Magnetic Ride Control 4.0 delivers plush highway comfort||Over 800 lbs lighter than plug-in hybrid luxury rivals"
+          data-cons="Rear-wheel-drive traction demands respect in wet or cold weather||Trunk space is smaller than German midsize competitors||15 MPG combined fuel economy"
+          data-search="2026 cadillac ct5-v blackwing 2026 cadillac ct5-v blackwing review: the last 668-hp supercharged v8 manual sport sedan 6.2l supercharged lt4 v8 sedans &amp; wagons cadillac">
+    </div>
+  </div>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

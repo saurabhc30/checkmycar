@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <title>Contact Us | Ridewar</title>
+  <meta name="description" content="Get in touch with the Ridewar editorial team for specification corrections, review requests, or partnership inquiries.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="canonical" href="https://checkmycar.space/contact.html">
+  <link rel="icon" href="assets/images/site/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Ridewar">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Us | Ridewar">
+  <meta property="og:description" content="Get in touch with the Ridewar editorial team for specification corrections, review requests, or partnership inquiries.">
+  <meta property="og:url" content="https://checkmycar.space/contact.html">
+  <meta property="og:image" content="https://checkmycar.space/assets/images/site/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://checkmycar.space/assets/images/site/og-default.jpg">
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <section class="hero" style="padding:48px 0;">
+    <div class="container">
+      <span class="hero-tag hero-animate-1">Get in Touch</span>
+      <h1 class="hero-animate-2">Contact Ridewar</h1>
+      <p class="hero-animate-3" style="margin-bottom:0; max-width:720px;">
+        Spotted a spec update, want to request a car model page, or have feedback for our editorial team? Send us a message below.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="page-card reveal" style="max-width:760px;">
+        <form action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+          <input type="hidden" name="subject" value="New Message from Ridewar">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" class="form-control" required placeholder="Alex Morgan">
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" class="form-control" required placeholder="alex@checkmycar.space">
+          </div>
+          <div class="form-group">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic" class="form-control">
+              <option value="Car Model Request">Request a Car Model Page</option>
+              <option value="Spec Correction">Specification / Data Update</option>
+              <option value="Editorial Feedback">Editorial Feedback</option>
+              <option value="Business Inquiry">Partnership / Advertising</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" class="form-control" required placeholder="Write your message here..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="animation:none;">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
