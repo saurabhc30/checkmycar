@@ -1,77 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Ridewar</title>
-    <link>https://checkmycar.space/discover.html</link>
-    <atom:link href="https://checkmycar.space/feed.xml" rel="self" type="application/rss+xml"/>
+    <title>checkmycar</title>
+    <link>https://example.com/discover.html</link>
+    <atom:link href="https://example.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>2026 Car Reviews, Specs &amp; Comparison Tool</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>2026 Ford Mustang GTD Review: The $325,000 Street-Legal GT3 Race Car Built for the Nürburgring</title>
+      <link>https://example.com/cars/2026-ford-mustang-gtd.html</link>
+      <guid isPermaLink="true">https://example.com/cars/2026-ford-mustang-gtd.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Sports &amp; Performance</category>
+      <description>Featuring a rear transaxle, pushrod inboard suspension, and an 815-hp supercharged V8, the Mustang GTD is Ford’s most extreme road car ever.</description>
+      <enclosure url="https://example.com/assets/images/cars/2026-ford-mustang-gtd/og.jpg" length="71963" type="image/jpeg"/>
+      <media:thumbnail url="https://example.com/assets/images/cars/2026-ford-mustang-gtd/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://example.com/assets/images/cars/2026-ford-mustang-gtd/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Ford F-150 Raptor R Review: 720-HP Supercharged V8 Desert Runner</title>
+      <link>https://example.com/cars/2026-ford-f150-raptor-r.html</link>
+      <guid isPermaLink="true">https://example.com/cars/2026-ford-f150-raptor-r.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Pickup Trucks</category>
+      <description>Riding on 37-inch tires with Fox Dual Live Valve shocks and a 720-hp Predator V8, the Raptor R is the undisputed king of high-speed off-road trucks.</description>
+      <enclosure url="https://example.com/assets/images/cars/2026-ford-f150-raptor-r/og.jpg" length="71498" type="image/jpeg"/>
+      <media:thumbnail url="https://example.com/assets/images/cars/2026-ford-f150-raptor-r/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://example.com/assets/images/cars/2026-ford-f150-raptor-r/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
     <item>
       <title>2026 BMW M5 Touring Review: 717-HP Plug-In Hybrid Wagon Hits US &amp; UK Showrooms</title>
-      <link>https://checkmycar.space/cars/2026-bmw-m5-touring.html</link>
-      <guid isPermaLink="true">https://checkmycar.space/cars/2026-bmw-m5-touring.html</guid>
+      <link>https://example.com/cars/2026-bmw-m5-touring.html</link>
+      <guid isPermaLink="true">https://example.com/cars/2026-bmw-m5-touring.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <category>Sedans &amp; Wagons</category>
       <description>Combining a twin-turbo V8 with an electric motor, the M5 Touring delivers supercar straight-line speed alongside genuine family wagon utility.</description>
-      <enclosure url="https://checkmycar.space/assets/images/cars/2026-bmw-m5-touring/og.jpg" length="72043" type="image/jpeg"/>
-      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-bmw-m5-touring/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://checkmycar.space/assets/images/cars/2026-bmw-m5-touring/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://example.com/assets/images/cars/2026-bmw-m5-touring/og.jpg" length="72043" type="image/jpeg"/>
+      <media:thumbnail url="https://example.com/assets/images/cars/2026-bmw-m5-touring/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://example.com/assets/images/cars/2026-bmw-m5-touring/og.jpg" medium="image" width="1200" height="630"/>
     </item>
     <item>
       <title>2026 Chevrolet Corvette ZR1: 1,064 Horsepower Makes America’s Supercar a Hypercar Slayer</title>
-      <link>https://checkmycar.space/cars/2026-chevrolet-corvette-zr1.html</link>
-      <guid isPermaLink="true">https://checkmycar.space/cars/2026-chevrolet-corvette-zr1.html</guid>
+      <link>https://example.com/cars/2026-chevrolet-corvette-zr1.html</link>
+      <guid isPermaLink="true">https://example.com/cars/2026-chevrolet-corvette-zr1.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <category>Sports &amp; Performance</category>
       <description>With a twin-turbocharged 5.5-liter flat-plane-crank LT7 V8 and 233-mph top speed, the C8 ZR1 rewrites the rules of value-per-horsepower.</description>
-      <enclosure url="https://checkmycar.space/assets/images/cars/2026-chevrolet-corvette-zr1/og.jpg" length="72442" type="image/jpeg"/>
-      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-chevrolet-corvette-zr1/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://checkmycar.space/assets/images/cars/2026-chevrolet-corvette-zr1/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://example.com/assets/images/cars/2026-chevrolet-corvette-zr1/og.jpg" length="72442" type="image/jpeg"/>
+      <media:thumbnail url="https://example.com/assets/images/cars/2026-chevrolet-corvette-zr1/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://example.com/assets/images/cars/2026-chevrolet-corvette-zr1/og.jpg" medium="image" width="1200" height="630"/>
     </item>
     <item>
       <title>2026 BMW M2 CS First Drive: 523 HP and Carbon Diet Make It the Purest Modern M Car</title>
-      <link>https://checkmycar.space/cars/2026-bmw-m2-cs.html</link>
-      <guid isPermaLink="true">https://checkmycar.space/cars/2026-bmw-m2-cs.html</guid>
+      <link>https://example.com/cars/2026-bmw-m2-cs.html</link>
+      <guid isPermaLink="true">https://example.com/cars/2026-bmw-m2-cs.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <category>Sports &amp; Performance</category>
       <description>Lighter, sharper, and packing M3 Competition power into a compact wheelbase, the 2026 M2 CS is built for back-road purists.</description>
-      <enclosure url="https://checkmycar.space/assets/images/cars/2026-bmw-m2-cs/og.jpg" length="68459" type="image/jpeg"/>
-      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-bmw-m2-cs/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://checkmycar.space/assets/images/cars/2026-bmw-m2-cs/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://example.com/assets/images/cars/2026-bmw-m2-cs/og.jpg" length="68459" type="image/jpeg"/>
+      <media:thumbnail url="https://example.com/assets/images/cars/2026-bmw-m2-cs/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://example.com/assets/images/cars/2026-bmw-m2-cs/og.jpg" medium="image" width="1200" height="630"/>
     </item>
     <item>
       <title>2026 Ferrari 12Cilindri Review: A 9,500-RPM Naturally Aspirated V12 Masterpiece</title>
-      <link>https://checkmycar.space/cars/2026-ferrari-12cilindri.html</link>
-      <guid isPermaLink="true">https://checkmycar.space/cars/2026-ferrari-12cilindri.html</guid>
+      <link>https://example.com/cars/2026-ferrari-12cilindri.html</link>
+      <guid isPermaLink="true">https://example.com/cars/2026-ferrari-12cilindri.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <category>Sports &amp; Performance</category>
       <description>No turbos, no hybrid batteries—just 819 horsepower from a howling 6.5-liter V12 wrapped in 365 GTB/4 Daytona-inspired bodywork.</description>
-      <enclosure url="https://checkmycar.space/assets/images/cars/2026-ferrari-12cilindri/og.jpg" length="70293" type="image/jpeg"/>
-      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-ferrari-12cilindri/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://checkmycar.space/assets/images/cars/2026-ferrari-12cilindri/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://example.com/assets/images/cars/2026-ferrari-12cilindri/og.jpg" length="70293" type="image/jpeg"/>
+      <media:thumbnail url="https://example.com/assets/images/cars/2026-ferrari-12cilindri/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://example.com/assets/images/cars/2026-ferrari-12cilindri/og.jpg" medium="image" width="1200" height="630"/>
     </item>
     <item>
       <title>2026 Audi RS 6 Avant Performance Review: 621 HP of Flared-Fender Autobahn Perfection</title>
-      <link>https://checkmycar.space/cars/2026-audi-rs6-avant-performance.html</link>
-      <guid isPermaLink="true">https://checkmycar.space/cars/2026-audi-rs6-avant-performance.html</guid>
+      <link>https://example.com/cars/2026-audi-rs6-avant-performance.html</link>
+      <guid isPermaLink="true">https://example.com/cars/2026-audi-rs6-avant-performance.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <category>Sedans &amp; Wagons</category>
       <description>Larger turbochargers, reduced sound deadening, and a mechanical center differential keep Audi’s flagship super-wagon at the top of enthusiast wishlists.</description>
-      <enclosure url="https://checkmycar.space/assets/images/cars/2026-audi-rs6-avant-performance/og.jpg" length="74864" type="image/jpeg"/>
-      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-audi-rs6-avant-performance/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://checkmycar.space/assets/images/cars/2026-audi-rs6-avant-performance/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://example.com/assets/images/cars/2026-audi-rs6-avant-performance/og.jpg" length="74864" type="image/jpeg"/>
+      <media:thumbnail url="https://example.com/assets/images/cars/2026-audi-rs6-avant-performance/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://example.com/assets/images/cars/2026-audi-rs6-avant-performance/og.jpg" medium="image" width="1200" height="630"/>
     </item>
     <item>
       <title>2026 Cadillac CT5-V Blackwing Review: The Last 668-HP Supercharged V8 Manual Sport Sedan</title>
-      <link>https://checkmycar.space/cars/2026-cadillac-ct5-v-blackwing.html</link>
-      <guid isPermaLink="true">https://checkmycar.space/cars/2026-cadillac-ct5-v-blackwing.html</guid>
+      <link>https://example.com/cars/2026-cadillac-ct5-v-blackwing.html</link>
+      <guid isPermaLink="true">https://example.com/cars/2026-cadillac-ct5-v-blackwing.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <category>Sedans &amp; Wagons</category>
       <description>Updated with a 33-inch curved LED display and Precision Track Package, the CT5-V Blackwing remains the ultimate analog-spirited luxury sedan.</description>
-      <enclosure url="https://checkmycar.space/assets/images/cars/2026-cadillac-ct5-v-blackwing/og.jpg" length="71912" type="image/jpeg"/>
-      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-cadillac-ct5-v-blackwing/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://checkmycar.space/assets/images/cars/2026-cadillac-ct5-v-blackwing/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://example.com/assets/images/cars/2026-cadillac-ct5-v-blackwing/og.jpg" length="71912" type="image/jpeg"/>
+      <media:thumbnail url="https://example.com/assets/images/cars/2026-cadillac-ct5-v-blackwing/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://example.com/assets/images/cars/2026-cadillac-ct5-v-blackwing/og.jpg" medium="image" width="1200" height="630"/>
     </item>
   </channel>
 </rss>
