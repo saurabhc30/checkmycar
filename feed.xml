@@ -1,99 +1,264 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>checkmycar</title>
-    <link>https://example.com/discover.html</link>
-    <atom:link href="https://example.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <title>CheckMyCar</title>
+    <link>https://checkmycar.space/discover.html</link>
+    <atom:link href="https://checkmycar.space/feed.xml" rel="self" type="application/rss+xml"/>
     <description>2026 Car Reviews, Specs &amp; Comparison Tool</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>2026 Porsche 911 Carrera GTS Review: Why Purists Were Wrong About the T-Hybrid</title>
+      <link>https://checkmycar.space/cars/2026-porsche-911-carrera-gts.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-porsche-911-carrera-gts.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Sports &amp; Performance</category>
+      <description>Porsche’s first street-legal hybrid 911 pairs an electric turbocharger with a 3.6-liter flat-six for instant boost and 532 horsepower.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-porsche-911-carrera-gts/og.jpg" length="78333" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-porsche-911-carrera-gts/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-porsche-911-carrera-gts/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Rivian R1S Tri-Motor Tested: 850 Horsepower Meets 370 Miles of Real-World Range</title>
+      <link>https://checkmycar.space/cars/2026-rivian-r1s-tri-motor.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-rivian-r1s-tri-motor.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Electric Vehicles</category>
+      <description>With Gen-2 zonal electrical architecture, in-house Ascend motors, and NACS Supercharger access, the updated R1S redefines the three-row luxury EV.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-rivian-r1s-tri-motor/og.jpg" length="75136" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-rivian-r1s-tri-motor/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-rivian-r1s-tri-motor/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Toyota GR Supra Final Edition Review: Sending Off the MkV With Manual-Shift Magic</title>
+      <link>https://checkmycar.space/cars/2026-toyota-gr-supra-final-edition.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-toyota-gr-supra-final-edition.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Sports &amp; Performance</category>
+      <description>Enhanced chassis bracing, upgraded Brembo brakes, and a slick 6-speed manual gearbox give the fifth-generation Supra a fitting farewell.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-toyota-gr-supra-final-edition/og.jpg" length="78273" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-toyota-gr-supra-final-edition/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-toyota-gr-supra-final-edition/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Lucid Air Grand Touring Review: 512 Miles of Range Still Beats Every EV on Sale</title>
+      <link>https://checkmycar.space/cars/2026-lucid-air-grand-touring.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-lucid-air-grand-touring.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Electric Vehicles</category>
+      <description>With a 900V electrical architecture, heat-pump thermal efficiency, and 819 horsepower, Lucid sets the gold standard for long-distance luxury EVs.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-lucid-air-grand-touring/og.jpg" length="73977" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-lucid-air-grand-touring/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-lucid-air-grand-touring/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Hyundai Ioniq 5 N Review: Simulated Gearshifts Make This 641-HP EV Pure Joy</title>
+      <link>https://checkmycar.space/cars/2026-hyundai-ioniq-5-n.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-hyundai-ioniq-5-n.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Electric Vehicles</category>
+      <description>Hyundai proves electric performance cars don’t have to feel clinical, combining N e-Shift paddle feedback with track-ready battery cooling.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-hyundai-ioniq-5-n/og.jpg" length="70412" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-hyundai-ioniq-5-n/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-hyundai-ioniq-5-n/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Porsche Macan Turbo Electric Review: 630 HP Compact SUV Drives Like a Hot Hatch</title>
+      <link>https://checkmycar.space/cars/2026-porsche-macan-turbo-electric.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-porsche-macan-turbo-electric.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Electric Vehicles</category>
+      <description>Built on the 800-volt PPE platform with rear-axle steering and an electronically controlled rear differential, the electric Macan sets a dynamic benchmark.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-porsche-macan-turbo-electric/og.jpg" length="76489" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-porsche-macan-turbo-electric/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-porsche-macan-turbo-electric/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Kia EV9 GT Review: The 501-Horsepower Three-Row Family EV With Virtual Gearshifts</title>
+      <link>https://checkmycar.space/cars/2026-kia-ev9-gt.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-kia-ev9-gt.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Electric Vehicles</category>
+      <description>Borrowing chassis tricks from the EV6 GT, the 2026 EV9 GT brings adaptive dampers, neon-green brake calipers, and 4.3-second acceleration to a 3-row SUV.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-kia-ev9-gt/og.jpg" length="68598" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-kia-ev9-gt/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-kia-ev9-gt/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Range Rover Sport SV Review: 626-HP Twin-Turbo V8 Meets Hydraulic 6D Dynamics</title>
+      <link>https://checkmycar.space/cars/2026-range-rover-sport-sv.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-range-rover-sport-sv.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Luxury &amp; Off-Road SUVs</category>
+      <description>Ditching traditional anti-roll bars for interconnected hydraulic dampers, the Range Rover Sport SV corners flat while keeping genuine off-road poise.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-range-rover-sport-sv/og.jpg" length="83902" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-range-rover-sport-sv/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-range-rover-sport-sv/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Toyota Land Cruiser Review: Retro Heritage Styling With 465 lb-ft of Hybrid Torque</title>
+      <link>https://checkmycar.space/cars/2026-toyota-land-cruiser-hybrid.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-toyota-land-cruiser-hybrid.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Luxury &amp; Off-Road SUVs</category>
+      <description>Trimmed down to a nimble two-row trail footprint with full-time 4WD and locking differentials, the reborn Land Cruiser nails modern overlanding.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-toyota-land-cruiser-hybrid/og.jpg" length="79203" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-toyota-land-cruiser-hybrid/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-toyota-land-cruiser-hybrid/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Lexus GX 550 Overtrail+ Review: Twin-Turbo V6 Muscle Meets Chiseled Luxury</title>
+      <link>https://checkmycar.space/cars/2026-lexus-gx-550-overtrail.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-lexus-gx-550-overtrail.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Luxury &amp; Off-Road SUVs</category>
+      <description>Riding on 33-inch Toyo all-terrain tires with E-KDSS suspension, the GX 550 Overtrail+ is Lexus’s most capable and handsome SUV in decades.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-lexus-gx-550-overtrail/og.jpg" length="75361" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-lexus-gx-550-overtrail/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-lexus-gx-550-overtrail/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Porsche Cayenne GTS Review: 493-HP Twin-Turbo V8 Hits the Sweet Spot of the Lineup</title>
+      <link>https://checkmycar.space/cars/2026-porsche-cayenne-gts.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-porsche-cayenne-gts.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Luxury &amp; Off-Road SUVs</category>
+      <description>Borrowing suspension geometry from the Cayenne Turbo GT and pairing it with a soulful V8, the GTS is the driver’s pick among midsize luxury SUVs.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-porsche-cayenne-gts/og.jpg" length="74041" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-porsche-cayenne-gts/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-porsche-cayenne-gts/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Honda Civic Type R Review: Still the Benchmark Front-Wheel-Drive Performance Car</title>
+      <link>https://checkmycar.space/cars/2026-honda-civic-type-r.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-honda-civic-type-r.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Sedans &amp; Wagons</category>
+      <description>With a 315-hp VTEC turbo four, razor-sharp 6-speed manual, and generous hatchback cargo room, the FL5 Type R is a modern classic.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-honda-civic-type-r/og.jpg" length="71633" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-honda-civic-type-r/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-honda-civic-type-r/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Toyota Camry XSE AWD Review: 47 MPG Combined Meets Sport-Tuned Hybrid Poise</title>
+      <link>https://checkmycar.space/cars/2026-toyota-camry-xse-awd.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-toyota-camry-xse-awd.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Sedans &amp; Wagons</category>
+      <description>Now exclusively hybrid across every trim, the ninth-generation Camry XSE pairs 232 horsepower with all-weather AWD and sharp styling.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-toyota-camry-xse-awd/og.jpg" length="75396" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-toyota-camry-xse-awd/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-toyota-camry-xse-awd/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Rivian R1T Quad-Motor Review: 1,025 Horsepower and 2.5-Second 0–60 in an Electric Truck</title>
+      <link>https://checkmycar.space/cars/2026-rivian-r1t-quad-motor.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-rivian-r1t-quad-motor.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Pickup Trucks</category>
+      <description>With four independent Ascend electric motors and Kick Turn capability, the flagship 2026 R1T Quad-Motor redefines electric pickup performance.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-rivian-r1t-quad-motor/og.jpg" length="75126" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-rivian-r1t-quad-motor/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-rivian-r1t-quad-motor/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>2026 Toyota Tacoma TRD Pro Review: IsoDynamic Shock-Absorbing Seats and Hybrid Power</title>
+      <link>https://checkmycar.space/cars/2026-toyota-tacoma-trd-pro.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-toyota-tacoma-trd-pro.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Pickup Trucks</category>
+      <description>Featuring air-over-oil dampers built right into the front seats and a 326-hp i-FORCE MAX hybrid powertrain, the Tacoma TRD Pro is built for rugged trails.</description>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-toyota-tacoma-trd-pro/og.jpg" length="72023" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-toyota-tacoma-trd-pro/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-toyota-tacoma-trd-pro/og.jpg" medium="image" width="1200" height="630"/>
+    </item>
     <item>
       <title>2026 Ford Mustang GTD Review: The $325,000 Street-Legal GT3 Race Car Built for the Nürburgring</title>
-      <link>https://example.com/cars/2026-ford-mustang-gtd.html</link>
-      <guid isPermaLink="true">https://example.com/cars/2026-ford-mustang-gtd.html</guid>
+      <link>https://checkmycar.space/cars/2026-ford-mustang-gtd.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-ford-mustang-gtd.html</guid>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
       <category>Sports &amp; Performance</category>
       <description>Featuring a rear transaxle, pushrod inboard suspension, and an 815-hp supercharged V8, the Mustang GTD is Ford’s most extreme road car ever.</description>
-      <enclosure url="https://example.com/assets/images/cars/2026-ford-mustang-gtd/og.jpg" length="71963" type="image/jpeg"/>
-      <media:thumbnail url="https://example.com/assets/images/cars/2026-ford-mustang-gtd/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://example.com/assets/images/cars/2026-ford-mustang-gtd/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-ford-mustang-gtd/og.jpg" length="71963" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-ford-mustang-gtd/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-ford-mustang-gtd/og.jpg" medium="image" width="1200" height="630"/>
     </item>
     <item>
       <title>2026 Ford F-150 Raptor R Review: 720-HP Supercharged V8 Desert Runner</title>
-      <link>https://example.com/cars/2026-ford-f150-raptor-r.html</link>
-      <guid isPermaLink="true">https://example.com/cars/2026-ford-f150-raptor-r.html</guid>
+      <link>https://checkmycar.space/cars/2026-ford-f150-raptor-r.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-ford-f150-raptor-r.html</guid>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
       <category>Pickup Trucks</category>
       <description>Riding on 37-inch tires with Fox Dual Live Valve shocks and a 720-hp Predator V8, the Raptor R is the undisputed king of high-speed off-road trucks.</description>
-      <enclosure url="https://example.com/assets/images/cars/2026-ford-f150-raptor-r/og.jpg" length="71498" type="image/jpeg"/>
-      <media:thumbnail url="https://example.com/assets/images/cars/2026-ford-f150-raptor-r/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://example.com/assets/images/cars/2026-ford-f150-raptor-r/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-ford-f150-raptor-r/og.jpg" length="71498" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-ford-f150-raptor-r/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-ford-f150-raptor-r/og.jpg" medium="image" width="1200" height="630"/>
     </item>
     <item>
       <title>2026 BMW M5 Touring Review: 717-HP Plug-In Hybrid Wagon Hits US &amp; UK Showrooms</title>
-      <link>https://example.com/cars/2026-bmw-m5-touring.html</link>
-      <guid isPermaLink="true">https://example.com/cars/2026-bmw-m5-touring.html</guid>
+      <link>https://checkmycar.space/cars/2026-bmw-m5-touring.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-bmw-m5-touring.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <category>Sedans &amp; Wagons</category>
       <description>Combining a twin-turbo V8 with an electric motor, the M5 Touring delivers supercar straight-line speed alongside genuine family wagon utility.</description>
-      <enclosure url="https://example.com/assets/images/cars/2026-bmw-m5-touring/og.jpg" length="72043" type="image/jpeg"/>
-      <media:thumbnail url="https://example.com/assets/images/cars/2026-bmw-m5-touring/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://example.com/assets/images/cars/2026-bmw-m5-touring/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-bmw-m5-touring/og.jpg" length="72043" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-bmw-m5-touring/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-bmw-m5-touring/og.jpg" medium="image" width="1200" height="630"/>
     </item>
     <item>
       <title>2026 Chevrolet Corvette ZR1: 1,064 Horsepower Makes America’s Supercar a Hypercar Slayer</title>
-      <link>https://example.com/cars/2026-chevrolet-corvette-zr1.html</link>
-      <guid isPermaLink="true">https://example.com/cars/2026-chevrolet-corvette-zr1.html</guid>
+      <link>https://checkmycar.space/cars/2026-chevrolet-corvette-zr1.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-chevrolet-corvette-zr1.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <category>Sports &amp; Performance</category>
       <description>With a twin-turbocharged 5.5-liter flat-plane-crank LT7 V8 and 233-mph top speed, the C8 ZR1 rewrites the rules of value-per-horsepower.</description>
-      <enclosure url="https://example.com/assets/images/cars/2026-chevrolet-corvette-zr1/og.jpg" length="72442" type="image/jpeg"/>
-      <media:thumbnail url="https://example.com/assets/images/cars/2026-chevrolet-corvette-zr1/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://example.com/assets/images/cars/2026-chevrolet-corvette-zr1/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-chevrolet-corvette-zr1/og.jpg" length="72442" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-chevrolet-corvette-zr1/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-chevrolet-corvette-zr1/og.jpg" medium="image" width="1200" height="630"/>
     </item>
     <item>
       <title>2026 BMW M2 CS First Drive: 523 HP and Carbon Diet Make It the Purest Modern M Car</title>
-      <link>https://example.com/cars/2026-bmw-m2-cs.html</link>
-      <guid isPermaLink="true">https://example.com/cars/2026-bmw-m2-cs.html</guid>
+      <link>https://checkmycar.space/cars/2026-bmw-m2-cs.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-bmw-m2-cs.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <category>Sports &amp; Performance</category>
       <description>Lighter, sharper, and packing M3 Competition power into a compact wheelbase, the 2026 M2 CS is built for back-road purists.</description>
-      <enclosure url="https://example.com/assets/images/cars/2026-bmw-m2-cs/og.jpg" length="68459" type="image/jpeg"/>
-      <media:thumbnail url="https://example.com/assets/images/cars/2026-bmw-m2-cs/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://example.com/assets/images/cars/2026-bmw-m2-cs/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-bmw-m2-cs/og.jpg" length="68459" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-bmw-m2-cs/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-bmw-m2-cs/og.jpg" medium="image" width="1200" height="630"/>
     </item>
     <item>
       <title>2026 Ferrari 12Cilindri Review: A 9,500-RPM Naturally Aspirated V12 Masterpiece</title>
-      <link>https://example.com/cars/2026-ferrari-12cilindri.html</link>
-      <guid isPermaLink="true">https://example.com/cars/2026-ferrari-12cilindri.html</guid>
+      <link>https://checkmycar.space/cars/2026-ferrari-12cilindri.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-ferrari-12cilindri.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <category>Sports &amp; Performance</category>
       <description>No turbos, no hybrid batteries—just 819 horsepower from a howling 6.5-liter V12 wrapped in 365 GTB/4 Daytona-inspired bodywork.</description>
-      <enclosure url="https://example.com/assets/images/cars/2026-ferrari-12cilindri/og.jpg" length="70293" type="image/jpeg"/>
-      <media:thumbnail url="https://example.com/assets/images/cars/2026-ferrari-12cilindri/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://example.com/assets/images/cars/2026-ferrari-12cilindri/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-ferrari-12cilindri/og.jpg" length="70293" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-ferrari-12cilindri/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-ferrari-12cilindri/og.jpg" medium="image" width="1200" height="630"/>
     </item>
     <item>
       <title>2026 Audi RS 6 Avant Performance Review: 621 HP of Flared-Fender Autobahn Perfection</title>
-      <link>https://example.com/cars/2026-audi-rs6-avant-performance.html</link>
-      <guid isPermaLink="true">https://example.com/cars/2026-audi-rs6-avant-performance.html</guid>
+      <link>https://checkmycar.space/cars/2026-audi-rs6-avant-performance.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-audi-rs6-avant-performance.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <category>Sedans &amp; Wagons</category>
       <description>Larger turbochargers, reduced sound deadening, and a mechanical center differential keep Audi’s flagship super-wagon at the top of enthusiast wishlists.</description>
-      <enclosure url="https://example.com/assets/images/cars/2026-audi-rs6-avant-performance/og.jpg" length="74864" type="image/jpeg"/>
-      <media:thumbnail url="https://example.com/assets/images/cars/2026-audi-rs6-avant-performance/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://example.com/assets/images/cars/2026-audi-rs6-avant-performance/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-audi-rs6-avant-performance/og.jpg" length="74864" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-audi-rs6-avant-performance/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-audi-rs6-avant-performance/og.jpg" medium="image" width="1200" height="630"/>
     </item>
     <item>
       <title>2026 Cadillac CT5-V Blackwing Review: The Last 668-HP Supercharged V8 Manual Sport Sedan</title>
-      <link>https://example.com/cars/2026-cadillac-ct5-v-blackwing.html</link>
-      <guid isPermaLink="true">https://example.com/cars/2026-cadillac-ct5-v-blackwing.html</guid>
+      <link>https://checkmycar.space/cars/2026-cadillac-ct5-v-blackwing.html</link>
+      <guid isPermaLink="true">https://checkmycar.space/cars/2026-cadillac-ct5-v-blackwing.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <category>Sedans &amp; Wagons</category>
       <description>Updated with a 33-inch curved LED display and Precision Track Package, the CT5-V Blackwing remains the ultimate analog-spirited luxury sedan.</description>
-      <enclosure url="https://example.com/assets/images/cars/2026-cadillac-ct5-v-blackwing/og.jpg" length="71912" type="image/jpeg"/>
-      <media:thumbnail url="https://example.com/assets/images/cars/2026-cadillac-ct5-v-blackwing/thumb.jpg" width="640" height="360"/>
-      <media:content url="https://example.com/assets/images/cars/2026-cadillac-ct5-v-blackwing/og.jpg" medium="image" width="1200" height="630"/>
+      <enclosure url="https://checkmycar.space/assets/images/cars/2026-cadillac-ct5-v-blackwing/og.jpg" length="71912" type="image/jpeg"/>
+      <media:thumbnail url="https://checkmycar.space/assets/images/cars/2026-cadillac-ct5-v-blackwing/thumb.jpg" width="640" height="360"/>
+      <media:content url="https://checkmycar.space/assets/images/cars/2026-cadillac-ct5-v-blackwing/og.jpg" medium="image" width="1200" height="630"/>
     </item>
   </channel>
 </rss>
