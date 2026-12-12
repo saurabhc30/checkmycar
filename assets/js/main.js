@@ -6,7 +6,11 @@
    ========================================================================== */
 (function () {
   const path = window.location.pathname;
-  const prefix = path.includes("/cars/") ? "../" : "";
+  const cleanPath = path.replace(/\/+$/, "");
+  const parts = cleanPath.split("/").filter(Boolean);
+  const depth = parts.length > 1 ? parts.length - 1 : 0;
+  const prefix = "../".repeat(depth);
+
   const esc = (s) => String(s || "").replace(/[&<>"']/g, (m) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[m]));
@@ -92,6 +96,7 @@
         <ul class="nav-links" id="nav-links">
           <li><a href="${prefix}index.html"${act("index.html")}>Home</a></li>
           <li><a href="${prefix}discover.html"${act("discover.html")}>Discover</a></li>
+          <li><a href="${prefix}blog.html"${act("blog.html")}>Blog</a></li>
           <li class="has-dropdown" id="cat-dropdown-parent">
             <button type="button" class="dropdown-trigger" id="cat-dropdown-btn" aria-expanded="false">Car Categories ▾</button>
             <ul class="nav-dropdown">
